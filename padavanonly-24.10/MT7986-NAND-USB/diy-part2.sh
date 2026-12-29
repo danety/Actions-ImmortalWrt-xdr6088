@@ -21,6 +21,8 @@ git clone https://github.com/sbwml/luci-app-openlist2 package/openlist
 git clone https://github.com/lgs2007m/luci-app-easytier package/luci-app-easytier
 git clone https://github.com/gdy666/luci-app-lucky package/lucky
 git clone https://github.com/Kuron88/luci-app-xupnpd package/luci-app-xupnpd
+git clone https://github.com/fxfall/zmesh-agent package/zmesh-agent
+#git clone https://github.com/fxfall/zmesh package/luci-app-zmesh
 ##-----Fix nginx.config for luci-app-quickfile------
 cat > feeds/packages/net/nginx-util/files/nginx.config << 'EOF'
 
